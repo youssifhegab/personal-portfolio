@@ -10,6 +10,7 @@ const Skills = () => {
   return (
     <div className='container' id='skills'>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='title'
@@ -18,6 +19,7 @@ const Skills = () => {
         <h1>Skills And Experience</h1>
       </motion.div>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='select'
@@ -38,6 +40,7 @@ const Skills = () => {
         </button>
       </motion.div>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='skills'
@@ -54,6 +57,7 @@ const Skills = () => {
           })}
       </motion.div>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='experiencs'
@@ -73,6 +77,7 @@ const Skills = () => {
               );
             })}
             <motion.div
+              viewport={{ once: true }}
               initial={{ opacity: 0 }}
               whileInView={{ y: [-50, 0], opacity: 1 }}
               className='finishes_container'

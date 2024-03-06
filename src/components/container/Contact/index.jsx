@@ -14,6 +14,7 @@ const Contact = () => {
   return (
     <div className='container' id='contact'>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='title'
@@ -23,6 +24,7 @@ const Contact = () => {
       </motion.div>
       <div className='contact_form'>
         <motion.div
+          viewport={{ once: true }}
           initial={{ x: 0, opacity: 0 }}
           whileInView={{ x: [-150, 0], opacity: 1 }}
           transition={{ duration: 1 }}
@@ -46,6 +48,7 @@ const Contact = () => {
           </div>
         </motion.div>
         <motion.form
+          viewport={{ once: true }}
           action='https://formspree.io/f/mbjebwvq'
           method='POST'
           initial={{ x: 0, opacity: 0 }}
@@ -66,6 +69,7 @@ const Contact = () => {
             <textarea name='message' placeholder='message'></textarea>
           </div>
           <motion.button
+            viewport={{ once: true }}
             aria-label='Send email'
             disabled={state.submitting}
             whileHover={{ scale: 1.1 }}

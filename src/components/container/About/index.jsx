@@ -3,11 +3,12 @@ import "./styles.scss";
 
 import { motion } from "framer-motion";
 import { bios } from "../../../Data";
-import portfolio from "../../../assets/image2.webp";
+import portfolio from "../../../assets/black-personal-photo2-cropped.webp";
 const About = () => {
   return (
     <div className='container ' id='about'>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='title'
@@ -18,6 +19,7 @@ const About = () => {
 
       <div className='about_container'>
         <motion.div
+          viewport={{ once: true }}
           initial={{ x: 0, opacity: 0 }}
           whileInView={{ x: [-250, 0], opacity: 1 }}
           transition={{ duration: 1 }}
@@ -26,17 +28,18 @@ const About = () => {
           <img src={portfolio} alt='profile' loading='lazy' />
         </motion.div>
         <motion.div
+          viewport={{ once: true }}
           className='about_right'
           initial={{ x: 0, opacity: 0 }}
           whileInView={{ x: [250, 0], opacity: 1 }}
           transition={{ duration: 1 }}
         >
           <h4>
-            Need a skilled developer to bring your website vision to life? With
-            over 2 years of hands-on experience as a frontend engineer/web
-            developer, I specialize in building high-performance web
-            applications using Reactjs, Nextjs and Ruby on rails. Let's make
-            your ideas a reality!
+            Experienced in building high-performance web applications, with over
+            2 years of hands-on experience. Proficient in Reactjs ,React native
+            and Nextjs. Developed several complex web applications and helped to
+            achieve an increase in page speed, improve user engagement, and
+            enhance SEO
           </h4>
           <div>
             {bios.map((bio) => {
@@ -52,6 +55,7 @@ const About = () => {
             })}
           </div>
           <motion.a
+            viewport={{ once: true }}
             href={import.meta.env.VITE_APP_RESUME}
             target='_blank'
             whileHover={{ scale: 1.1 }}

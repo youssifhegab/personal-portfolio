@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 const Footer = () => {
   return (
     <motion.div
+      viewport={{ once: true }}
       initial={{ opacity: 0 }}
       whileInView={{
         opacity: 1,

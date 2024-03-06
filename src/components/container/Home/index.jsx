@@ -19,6 +19,7 @@ const Home = () => {
 
   return (
     <motion.div
+      viewport={{ once: true }}
       className='container'
       id='home'
       initial={{ y: -15, opacity: 0 }}
@@ -41,6 +42,7 @@ const Home = () => {
           <br /> to craft innovative <br /> web products.
         </span>
         <motion.a
+          viewport={{ once: true }}
           href='#contact'
           whileHover={{ scale: 1.1 }}
           variants={moveVariants}

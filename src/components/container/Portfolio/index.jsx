@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from "react";
-import "./styles.scss";
-import { workNavs } from "../../../Data";
-import { workImages } from "../../../Data";
 import { FiGithub, FiEye } from "react-icons/fi";
 import { AiOutlineLink } from "react-icons/ai";
 import { motion } from "framer-motion";
+
+import "./styles.scss";
+import { workNavs } from "../../../Data";
+import { workImages } from "../../../Data";
 import CarouselComponent from "../../common/carousel";
 
 const Modal = React.lazy(() => import("../../common/modal"));
@@ -41,11 +42,10 @@ const Portfolio = () => {
     setActive(index);
   };
 
-  console.log({ works });
-
   return (
     <div className='container' id='portfolio'>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='PortfolioTitle'
@@ -54,6 +54,7 @@ const Portfolio = () => {
         <h1>Awesome Projects</h1>
       </motion.div>
       <motion.div
+        viewport={{ once: true }}
         initial={{ opacity: 0 }}
         whileInView={{ y: [-50, 0], opacity: 1 }}
         className='buttons'
@@ -73,6 +74,7 @@ const Portfolio = () => {
       </motion.div>
       <motion.div
         initial={{ x: 0, opacity: 0 }}
+        viewport={{ once: true }}
         whileInView={{ x: [-250, 0], opacity: 1 }}
         transition={{ duration: 1 }}
         exit={{ opacity: 0, y: -50 }}
@@ -89,6 +91,7 @@ const Portfolio = () => {
                   style={{ objectFit: "contain", borderRadius: "12px" }}
                 />
                 <motion.div
+                  viewport={{ once: true }}
                   initial={{ opacity: 0 }}
                   whileHover={{ opacity: [0, 1] }}
                   transition={{ duration: 0.3, ease: "easeInOut" }}
@@ -96,6 +99,7 @@ const Portfolio = () => {
                 >
                   {!!work?.githubLink && (
                     <motion.button
+                      viewport={{ once: true }}
                       aria-label='View github'
                       whileInView={{ scale: [0, 1] }}
                       whileHover={{ scale: [1, 1.1] }}
@@ -106,6 +110,7 @@ const Portfolio = () => {
                   )}
                   {work?.workImages?.length > 0 && (
                     <motion.button
+                      viewport={{ once: true }}
                       aria-label='view more images'
                       onClick={() => {
                         openModal();
@@ -120,6 +125,7 @@ const Portfolio = () => {
                   )}
                   {!!work?.link && (
                     <motion.button
+                      viewport={{ once: true }}
                       aria-label='view link'
                       onClick={() => window.open(work.link, "_blank")}
                       whileInView={{ scale: [0, 1] }}

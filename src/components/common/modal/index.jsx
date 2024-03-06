@@ -9,18 +9,21 @@ const Modal = ({ children, isOpen, onClose }) => {
     <AnimatePresence>
       {isOpen && (
         <motion.div
+          viewport={{ once: true }}
           className='modal-overlay'
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
         >
           <motion.div
+            viewport={{ once: true }}
             className='modal-content'
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 50, opacity: 0 }}
           >
             <motion.button
+              viewport={{ once: true }}
               aria-label='close modal'
               onClick={onClose}
               className='modal-close'

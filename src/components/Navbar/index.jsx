@@ -21,37 +21,43 @@ const Navbar = () => {
       },
     },
   };
+
   const navLinkVariants = {
     hidden: {
       opacity: 0,
       y: 30,
       height: 0,
-      zIndex: -10,
+      zIndex: -100,
+      display: "none",
     },
     visible: {
       opacity: 1,
       y: -30,
       zIndex: 30,
       height: "100vh",
+      display: "flex",
       transition: {
         delay: 0.3,
         type: "spring",
       },
     },
   };
+
   useEffect(() => {
-    window.addEventListener("scroll", () => {
+    const adjustScroll = () => {
       setScroll(window.scrollY > 20);
-    });
+    };
+
+    window.addEventListener("scroll", adjustScroll);
 
     return () => {
-      window.removeEventListener("scroll", () => {
-        setScroll(window.scrollY > 20);
-      });
+      window.removeEventListener("scroll", adjustScroll);
     };
   }, []);
+
   return (
     <motion.div
+      viewport={{ once: true }}
       initial={{ y: -25 }}
       animate={{ y: -5 }}
       transition={{ duration: 0.5 }}
@@ -84,13 +90,15 @@ const Navbar = () => {
           <HiMenuAlt4 />
         </div>
         <motion.ul
+          viewport={{ once: true }}
           className='closeMenu'
           variants={menuVariants}
           initial='hidden'
           animate={toggle ? "visible" : "hidden"}
-        ></motion.ul>
+        />
 
         <motion.div
+          viewport={{ once: true }}
           variants={navLinkVariants}
           initial='hidden'
           animate={toggle ? "visible" : "hidden"}
