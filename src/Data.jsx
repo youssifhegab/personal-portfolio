@@ -78,15 +78,21 @@ export const icons = [
 export const experiences = [
   {
     id: 1,
-    year: "2022",
+    year: "8-2021",
+    position: "Frontend Engineer SDE2",
+    company: "Zyda",
+  },
+  {
+    id: 2,
+    year: "3-2022",
     position: "Web Developer - freelance",
     company: "MakhzanX",
   },
   {
-    id: 2,
-    year: "2021",
-    position: "Junior Web Developer",
-    company: "Zyda",
+    id: 3,
+    year: "10-2023",
+    position: "Senior Frontend Engineer",
+    company: "Swft",
   },
 ];
 export const finishes = [
@@ -123,15 +129,6 @@ export const workImages = [
       { id: 3, image: work23 },
     ],
     link: "https://www.orderfast.com/en/nolabakery",
-  },
-  {
-    id: 3,
-    img: rails,
-    name: "Blog posts",
-    category: "web",
-    githubLink: "https://github.com/youssifhegab/backend-blog-post",
-    workImages: [],
-    link: "",
   },
   {
     id: 4,
