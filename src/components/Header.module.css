@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+.name {
+  font-weight: 600;
+  margin-inline-end: auto;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.links a,
+.language {
+  display: inline-block;
+  padding-block: 0.375rem;
+}
+
+.links a {
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .header nav {
+    order: 1;
+    flex-basis: 100%;
+  }
+}

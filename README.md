@@ -1,62 +1,28 @@
-# Personal Portfolio
+# Personal portfolio
 
-This is my personal portfolio website built with React.
+The source of [youssifhegab.com](https://youssifhegab.com), in English and Arabic. Built with Next.js and TypeScript.
 
-## Table of Contents
+The reasons behind the main choices are in [docs/decisions.md](docs/decisions.md).
 
-- [Description](#description)
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Technologies Used](#technologies-used)
-- [License](#license)
-- [Contact](#contact)
+## Run it
 
-## Description
+```bash
+yarn
+yarn dev
+```
 
-This project serves as my personal portfolio website, showcasing my skills, projects, and experiences. It provides visitors with an overview of my background and serves as a platform to showcase my work and achievements.
+## Check it
 
-## Features
+```bash
+yarn lint
+yarn typecheck
+yarn build && yarn test
+```
 
-- Interactive user interface
-- Responsive design
-- Sections for displaying skills, projects, experiences, etc.
-- Contact form or contact information
-- Customizable content
+The tests run in your installed Chrome, against the production build. CI runs the same checks on every push.
 
-## Installation
+## Update it
 
-1. Make sure you have [Node.js](https://nodejs.org) installed.
-2. Clone this repository to your local machine.
-3. Open a terminal and navigate to the project's directory.
-4. Run the following command to install the dependencies:
-
-
-## Usage
-
-1. After installing the dependencies, run the following command to start the development server:
-
-
-2. Open your web browser and visit `http://localhost:3000` to see the portfolio website.
-3. Customize the content and components according to your requirements. Update the styles, add your projects, experiences, and skills to the appropriate sections.
-4. Feel free to modify the design and layout to match your personal preferences and branding.
-
-## Technologies Used
-
-- React
-- HTML5
-- CSS3
-- SASS
-- JavaScript
-- React
-- Framer Motion
-
-## Contact
-
-If you have any questions, suggestions, or feedback, feel free to contact me:
-
-- Email: [youssif.hegab123@gmail.com]
-- Website: [youssifhegab.com]
-- LinkedIn: [https://www.linkedin.com/in/youssif-hegab-036b63189/]
-
-
+- **Text:** `src/content/en.ts` and `src/content/ar.ts`. TypeScript reports anything missing from either.
+- **Résumé:** replace `public/youssif-hegab-resume.pdf`.
+- **Colours and sizes:** `src/app/[lang]/globals.css`.

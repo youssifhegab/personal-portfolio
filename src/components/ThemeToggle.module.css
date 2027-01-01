@@ -1,0 +1,24 @@
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  /* Lines the icon up with the page edge, not the larger click area. */
+  margin-inline-end: -0.625rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  background: var(--plate);
+}
+
+/* The switch needs JavaScript. Without it, the page follows the system setting. */
+@media (scripting: none) {
+  .toggle {
+    display: none;
+  }
+}

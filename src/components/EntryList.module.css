@@ -1,0 +1,15 @@
+.list {
+  display: grid;
+  gap: 1.75rem 4rem;
+  margin-block-start: 2rem;
+}
+
+.list dt {
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

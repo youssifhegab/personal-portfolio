@@ -1,0 +1,70 @@
+.intro {
+  display: grid;
+  gap: 3rem;
+  padding-block: 2.5rem 4rem;
+}
+
+.heading {
+  font-size: 2.375rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+/* Arabic letters join, so they can't be tightened, and their marks need more height. */
+.heading:lang(ar) {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.text {
+  max-width: 38rem;
+  margin-block-start: 1.75rem;
+  font-size: 1.125rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin-block-start: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.button:hover {
+  color: var(--paper);
+  background: var(--accent);
+}
+
+.photo {
+  display: block;
+  width: 280px;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 1024px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 5rem;
+    padding-block: 3.5rem 6rem;
+  }
+
+  .heading {
+    font-size: 4rem;
+  }
+
+  .photo {
+    width: 340px;
+  }
+}

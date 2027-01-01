@@ -1,58 +1,30 @@
 {
-  "name": "react-starter",
-  "version": "0.1.0",
+  "name": "personal-portfolio",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "serve": "vite preview",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "playwright test"
   },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
   "dependencies": {
-    "@formspree/react": "^2.4.1",
-    "@hookform/resolvers": "^2.9.10",
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "@vitejs/plugin-react": "^4.0.0",
-    "axios": "^1.1.3",
-    "framer-motion": "^7.6.6",
-    "helmet": "^7.0.0",
-    "node-sass": "^7.0.3",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-helmet": "^6.1.0",
-    "react-hook-form": "^7.39.3",
-    "react-icons": "^4.8.0",
-    "react-responsive-carousel": "^3.2.23",
-    "react-router-dom": "^6.4.3",
-    "react-scripts": "5.0.1",
-    "vite-plugin-svgr": "^3.2.0",
-    "web-vitals": "^2.1.4",
-    "yup": "^0.32.11"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "@fontsource-variable/readex-pro": "^6.0.2",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "sass": "^1.62.1",
-    "vite": "^4.3.8",
-    "vite-plugin-imagemin": "^0.6.1"
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "typescript": "~6.0.3"
   }
 }
