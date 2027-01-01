@@ -6,6 +6,8 @@ The reasons behind the main choices are in [docs/decisions.md](docs/decisions.md
 
 ## Run it
 
+Needs Node 26. With nvm, run `nvm use` first.
+
 ```bash
 yarn
 yarn dev
